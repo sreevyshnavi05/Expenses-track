@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/expenses";
+const API_URL = "https://expenses-track01.onrender.com/api/expenses";
 
 export const getExpenses = async () => {
   const response = await axios.get(API_URL);
